@@ -1,0 +1,6 @@
+external
+.venv
+runs/
+*.h5
+__pycache__/
+.pytest_cache/
