@@ -26,4 +26,4 @@ MIT for the code. It uses the verifier's adapters (Apache 2.0), which `scripts/s
 
 ## AI involvement
 
-Claude Opus 5.5 in Claude Code wrote the code and ran it. I set the goal and the first targets, approved the plan and decided what to submit.
+Claude Opus 5.5 in Claude Code wrote the code and ran it. I set the goal and the first targets and decided what to submit.
